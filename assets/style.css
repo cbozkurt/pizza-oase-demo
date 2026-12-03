@@ -60,6 +60,7 @@ p{margin:0 0 1em}
 
 .info{background:var(--cream);border-bottom:1px solid var(--line)}
 .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding-block:44px}
+.info-grid.fit,.contact-grid.fit{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .info-item{display:flex;gap:16px;align-items:flex-start}
 .info-icon{flex:none;width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center}
 .info-item h2,.card h2,.site-footer h2{font-size:1.02rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:8px}
